@@ -1,4 +1,4 @@
-# Assignment 3: Digital Image Processing (DIP) - Image Processing Pipeline
+dnnd# Assignment 3: Digital Image Processing (DIP) - Image Processing Pipeline
 hello
 A comprehensive image processing project implementing key DIP concepts including image compression, segmentation, morphological processing, and analysis.
 
